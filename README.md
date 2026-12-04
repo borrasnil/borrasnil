@@ -14,6 +14,6 @@ Later, I became interested in strong error handling, performance and optimizatio
 Since then I have been learning and using Rust in my personal projects. <br>
 
 ## Experience
-Since I started my internship at KAOS I have been developing internal tooling using my Rust skills. <br>
+I've got the opportunity to develop internal tooling in Rust for my part-time internship at Kaos. <br>
 
 ---
