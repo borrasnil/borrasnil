@@ -1,6 +1,6 @@
 # Hey, I'm Nil 👋
 
-Systems developer interested in **performance-critical systems**, asynchronous programming and software architecture. <br>
+Systems developer specialized in **performance-critical systems**, asynchronous programming and software architecture. <br>
 - Studying Higher Education (DAM) at Monlau.
 - Working as a part-time Red Team intern at KAOS.
 
